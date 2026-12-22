@@ -8,6 +8,7 @@ from ..platforms.adamo import AdamoScraper
 from ..platforms.atehno import AtehnoScraper
 from ..platforms.bomba import BombaScraper
 from ..platforms.cactus import CactusScraper
+from ..platforms.comtel import ComtelScraper
 from ..platforms.darwin import DarwinScraper
 from ..platforms.enter import EnterScraper
 from ..platforms.geek import GeekScraper
@@ -36,6 +37,7 @@ REGISTRY["doxyterra"] = HoroshopScraper
 REGISTRY["atehno"] = AtehnoScraper
 REGISTRY["bomba"] = BombaScraper
 REGISTRY["cactus"] = CactusScraper
+REGISTRY["comtel"] = ComtelScraper
 REGISTRY["darwin"] = DarwinScraper
 REGISTRY["enter"] = EnterScraper
 REGISTRY["geek"] = GeekScraper
