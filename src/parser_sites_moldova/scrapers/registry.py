@@ -28,6 +28,7 @@ REGISTRY["ultra"] = UltraScraper
 REGISTRY["maximum"] = MaximumScraper
 REGISTRY["neocomputer"] = OpenCartScraper
 REGISTRY["accent"] = OpenCartScraper
+REGISTRY["unicom"] = OpenCartScraper
 REGISTRY["netshop"] = WooCommerceScraper
 REGISTRY["megashop"] = WooCommerceScraper
 REGISTRY["doxyterra"] = HoroshopScraper
