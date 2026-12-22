@@ -9,6 +9,7 @@ from ..platforms.generic import GenericScraper
 from ..platforms.horoshop import HoroshopScraper
 from ..platforms.maximum import MaximumScraper
 from ..platforms.opencart import OpenCartScraper
+from ..platforms.smart import SmartScraper
 from ..platforms.ultra import UltraScraper
 from ..platforms.woocommerce import WooCommerceScraper
 from .base import BaseScraper
@@ -24,6 +25,7 @@ REGISTRY["netshop"] = WooCommerceScraper
 REGISTRY["megashop"] = WooCommerceScraper
 REGISTRY["doxyterra"] = HoroshopScraper
 REGISTRY["atehno"] = AtehnoScraper
+REGISTRY["smart"] = SmartScraper
 
 
 def register(shop_id: str, cls: type[BaseScraper]) -> None:
