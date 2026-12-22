@@ -7,6 +7,7 @@ from ..models import Shop
 from ..platforms.adamo import AdamoScraper
 from ..platforms.atehno import AtehnoScraper
 from ..platforms.bomba import BombaScraper
+from ..platforms.cactus import CactusScraper
 from ..platforms.darwin import DarwinScraper
 from ..platforms.enter import EnterScraper
 from ..platforms.geek import GeekScraper
@@ -34,6 +35,7 @@ REGISTRY["megashop"] = WooCommerceScraper
 REGISTRY["doxyterra"] = HoroshopScraper
 REGISTRY["atehno"] = AtehnoScraper
 REGISTRY["bomba"] = BombaScraper
+REGISTRY["cactus"] = CactusScraper
 REGISTRY["darwin"] = DarwinScraper
 REGISTRY["enter"] = EnterScraper
 REGISTRY["geek"] = GeekScraper
