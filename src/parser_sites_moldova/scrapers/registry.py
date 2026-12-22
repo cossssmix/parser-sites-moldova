@@ -4,6 +4,7 @@ from __future__ import annotations
 
 from ..config import SHOP_BY_ID
 from ..models import Shop
+from ..platforms.atehno import AtehnoScraper
 from ..platforms.generic import GenericScraper
 from ..platforms.horoshop import HoroshopScraper
 from ..platforms.maximum import MaximumScraper
@@ -22,6 +23,7 @@ REGISTRY["accent"] = OpenCartScraper
 REGISTRY["netshop"] = WooCommerceScraper
 REGISTRY["megashop"] = WooCommerceScraper
 REGISTRY["doxyterra"] = HoroshopScraper
+REGISTRY["atehno"] = AtehnoScraper
 
 
 def register(shop_id: str, cls: type[BaseScraper]) -> None:

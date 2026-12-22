@@ -22,6 +22,9 @@ nodriver, camoufox, patchright, playwright-stealth (weak), cloudscraper (legacy)
 ## Validation (2026-12-22)
 
 - curl_cffi: Maximum.md -> 200 OK; Darwin.md -> 403 Cloudflare challenge (detected).
-- nodriver: unavailable (no Chrome/Chromium binary in environment).
-- camoufox: browser runtime download timed out in this environment (300s); validation pending. Use system Firefox or pre-download runtime.
-- Conclusion: non-CF shops parse via HTTP; CF shops require camoufox/nodriver runtime.
+- nodriver + Playwright Chromium (headless/headless=new): Darwin.md -> still 403 challenge.
+- Playwright Firefox (headless): Darwin.md -> still 403 challenge.
+- Patchright Chromium (headless): Darwin.md -> still 403 challenge.
+- cloudscraper: Darwin.md -> 403 challenge.
+- camoufox: runtime download did not complete in this environment.
+- Conclusion: standard headless browsers are blocked by Cloudflare managed challenge here. CF shops need anti-detect runtime (camoufox) or headed browser + proxy; generic fetcher already escalates to browser.
