@@ -10,7 +10,7 @@
 - [x] Test tiered fetcher against Darwin (Cloudflare) -> 403 challenge detected.
 - [x] Test against Maximum (no CF) -> 200 OK.
 - [x] camoufox runtime download attempted; timed out in env (pending).
-- [x] Dedicated parsers: Ultra, Maximum, NeoComputer, Accent, Netshop (+ Megashop).
+- [x] Dedicated parsers: Ultra, Maximum, NeoComputer, Accent, Netshop, Megashop, DoxyTerra.
 
 ## Phase 3 - Dedicated parsers (batch 1)
 
