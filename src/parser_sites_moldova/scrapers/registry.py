@@ -15,6 +15,7 @@ from ..platforms.opencart import OpenCartScraper
 from ..platforms.smart import SmartScraper
 from ..platforms.ultra import UltraScraper
 from ..platforms.woocommerce import WooCommerceScraper
+from ..platforms.xstore import XstoreScraper
 from .base import BaseScraper
 
 REGISTRY: dict[str, type[BaseScraper]] = {}
@@ -32,6 +33,7 @@ REGISTRY["bomba"] = BombaScraper
 REGISTRY["darwin"] = DarwinScraper
 REGISTRY["enter"] = EnterScraper
 REGISTRY["smart"] = SmartScraper
+REGISTRY["xstore"] = XstoreScraper
 
 
 def register(shop_id: str, cls: type[BaseScraper]) -> None:
