@@ -18,3 +18,10 @@
 ## Tools considered
 
 nodriver, camoufox, patchright, playwright-stealth (weak), cloudscraper (legacy), scrapy-playwright (rendering only).
+
+## Validation (2026-12-22)
+
+- curl_cffi: Maximum.md -> 200 OK; Darwin.md -> 403 Cloudflare challenge (detected).
+- nodriver: unavailable (no Chrome/Chromium binary in environment).
+- camoufox: downloading browser runtime; pending validation.
+- Conclusion: non-CF shops parse via HTTP; CF shops require camoufox/nodriver runtime.

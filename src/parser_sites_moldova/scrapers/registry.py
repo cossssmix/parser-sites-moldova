@@ -5,9 +5,15 @@ from __future__ import annotations
 from ..config import SHOP_BY_ID
 from ..models import Shop
 from ..platforms.generic import GenericScraper
+from ..platforms.maximum import MaximumScraper
+from ..platforms.ultra import UltraScraper
 from .base import BaseScraper
 
 REGISTRY: dict[str, type[BaseScraper]] = {}
+
+# Dedicated scrapers
+REGISTRY["ultra"] = UltraScraper
+REGISTRY["maximum"] = MaximumScraper
 
 
 def register(shop_id: str, cls: type[BaseScraper]) -> None:
