@@ -26,5 +26,6 @@ nodriver, camoufox, patchright, playwright-stealth (weak), cloudscraper (legacy)
 - Playwright Firefox (headless): Darwin.md -> still 403 challenge.
 - Patchright Chromium (headless): Darwin.md -> still 403 challenge.
 - cloudscraper: Darwin.md -> 403 challenge.
-- camoufox: runtime download did not complete in this environment.
-- Conclusion: standard headless browsers are blocked by Cloudflare managed challenge here. CF shops need anti-detect runtime (camoufox) or headed browser + proxy; generic fetcher already escalates to browser.
+- camoufox (headless): Darwin.md -> still 403 challenge.
+- camoufox (virtual/headed): requires Xvfb, not available in this environment.
+- Conclusion: Cloudflare managed challenge is not solvable in this headless environment. CF shops need a headed/anti-detect browser with Xvfb or residential proxy + Turnstile solving; generic fetcher already escalates to browser automatically.
