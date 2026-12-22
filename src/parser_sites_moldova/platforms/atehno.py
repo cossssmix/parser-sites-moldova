@@ -21,7 +21,7 @@ class AtehnoScraper(PlatformScraper):
     def parse_search(self, html: str, query: SearchQuery) -> list[Product]:
         soup = BeautifulSoup(html, "lxml")
         out: list[Product] = []
-        for card in soup.select(".product-item, .product_view_custom"):
+        for card in soup.select(".product-item"):
             link = card.select_one("h3 a, .img-wr")
             if not link:
                 link = card.select_one("a[href]")
