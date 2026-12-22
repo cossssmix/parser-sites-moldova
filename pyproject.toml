@@ -23,6 +23,7 @@ dependencies = [
     "structlog>=26.1.0",
     "tenacity>=9.2.1",
     "typer>=0.29.5",
+    "undetected-chromedriver>=3.5.5",
 ]
 
 [project.scripts]
