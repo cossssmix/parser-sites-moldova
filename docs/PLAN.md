@@ -10,7 +10,7 @@
 - [x] Test tiered fetcher against Darwin (Cloudflare) -> 403 challenge detected.
 - [x] Test against Maximum (no CF) -> 200 OK.
 - [x] camoufox runtime download attempted; timed out in env (pending).
-- [x] Dedicated parsers: Ultra, Maximum, NeoComputer, Accent, Netshop, Megashop, DoxyTerra, Atehno, Smart, Darwin, Enter, Bomba, Xstore, Geek, Adamo, PandaShop (16/25). Remaining shops use generic scraper (CF/JS-rendered or no parseable search results in this environment).
+- [x] Dedicated parsers: Ultra, Maximum, NeoComputer, Accent, Netshop, Megashop, DoxyTerra, Atehno, Smart, Darwin, Enter, Bomba, Xstore, Geek, Adamo, PandaShop, Cactus (17/25). Remaining shops use generic scraper (CF/JS-rendered or no parseable search results in this environment).
 
 ## Phase 3 - Dedicated parsers (batch 1)
 
