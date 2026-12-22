@@ -14,6 +14,7 @@ from ..platforms.generic import GenericScraper
 from ..platforms.horoshop import HoroshopScraper
 from ..platforms.maximum import MaximumScraper
 from ..platforms.opencart import OpenCartScraper
+from ..platforms.pandashop import PandaShopScraper
 from ..platforms.smart import SmartScraper
 from ..platforms.ultra import UltraScraper
 from ..platforms.woocommerce import WooCommerceScraper
@@ -36,6 +37,7 @@ REGISTRY["darwin"] = DarwinScraper
 REGISTRY["enter"] = EnterScraper
 REGISTRY["geek"] = GeekScraper
 REGISTRY["adamo"] = AdamoScraper
+REGISTRY["pandashop"] = PandaShopScraper
 REGISTRY["smart"] = SmartScraper
 REGISTRY["xstore"] = XstoreScraper
 
