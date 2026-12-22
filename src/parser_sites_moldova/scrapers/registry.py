@@ -4,6 +4,7 @@ from __future__ import annotations
 
 from ..config import SHOP_BY_ID
 from ..models import Shop
+from ..platforms.adamo import AdamoScraper
 from ..platforms.atehno import AtehnoScraper
 from ..platforms.bomba import BombaScraper
 from ..platforms.darwin import DarwinScraper
@@ -34,6 +35,7 @@ REGISTRY["bomba"] = BombaScraper
 REGISTRY["darwin"] = DarwinScraper
 REGISTRY["enter"] = EnterScraper
 REGISTRY["geek"] = GeekScraper
+REGISTRY["adamo"] = AdamoScraper
 REGISTRY["smart"] = SmartScraper
 REGISTRY["xstore"] = XstoreScraper
 
