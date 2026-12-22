@@ -1,0 +1,48 @@
+[project]
+name = "parser-sites-moldova"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "cossssmix", email = "cossssmix@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "aiosqlite>=0.22.1",
+    "beautifulsoup4>=4.15.0",
+    "camoufox>=0.5.11",
+    "curl-cffi>=0.17.1",
+    "httpx>=0.29.0",
+    "lxml>=6.2.1",
+    "nodriver>=0.50.99",
+    "playwright>=1.62.0",
+    "pydantic>=2.14.4",
+    "rich>=15.0.0",
+    "structlog>=26.1.0",
+    "tenacity>=9.2.1",
+    "typer>=0.29.5",
+]
+
+[project.scripts]
+parser-sites-moldova = "parser_sites_moldova:main"
+
+[build-system]
+requires = ["uv_build>=0.11.28,<0.12.0"]
+build-backend = "uv_build"
+
+[tool.mypy]
+ignore_missing_imports = true
+strict = false
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+testpaths = ["tests"]
+
+[dependency-groups]
+dev = [
+    "mypy>=2.5.0",
+    "pytest>=9.2.0",
+    "pytest-asyncio>=1.5.0",
+    "ruff>=0.17.8",
+]
