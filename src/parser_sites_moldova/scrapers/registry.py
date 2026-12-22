@@ -5,6 +5,8 @@ from __future__ import annotations
 from ..config import SHOP_BY_ID
 from ..models import Shop
 from ..platforms.atehno import AtehnoScraper
+from ..platforms.darwin import DarwinScraper
+from ..platforms.enter import EnterScraper
 from ..platforms.generic import GenericScraper
 from ..platforms.horoshop import HoroshopScraper
 from ..platforms.maximum import MaximumScraper
@@ -25,6 +27,8 @@ REGISTRY["netshop"] = WooCommerceScraper
 REGISTRY["megashop"] = WooCommerceScraper
 REGISTRY["doxyterra"] = HoroshopScraper
 REGISTRY["atehno"] = AtehnoScraper
+REGISTRY["darwin"] = DarwinScraper
+REGISTRY["enter"] = EnterScraper
 REGISTRY["smart"] = SmartScraper
 
 

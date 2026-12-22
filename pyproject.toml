@@ -18,12 +18,14 @@ dependencies = [
     "nodriver>=0.50.99",
     "patchright>=1.64.4",
     "playwright>=1.62.0",
+    "playwright-stealth>=2.0.3",
     "pydantic>=2.14.4",
     "rich>=15.0.0",
     "structlog>=26.1.0",
     "tenacity>=9.2.1",
     "typer>=0.29.5",
     "undetected-chromedriver>=3.5.5",
+    "zendriver>=0.20.1",
 ]
 
 [project.scripts]
