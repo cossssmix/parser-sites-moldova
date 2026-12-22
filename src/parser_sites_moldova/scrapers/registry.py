@@ -6,7 +6,9 @@ from ..config import SHOP_BY_ID
 from ..models import Shop
 from ..platforms.generic import GenericScraper
 from ..platforms.maximum import MaximumScraper
+from ..platforms.opencart import OpenCartScraper
 from ..platforms.ultra import UltraScraper
+from ..platforms.woocommerce import WooCommerceScraper
 from .base import BaseScraper
 
 REGISTRY: dict[str, type[BaseScraper]] = {}
@@ -14,6 +16,10 @@ REGISTRY: dict[str, type[BaseScraper]] = {}
 # Dedicated scrapers
 REGISTRY["ultra"] = UltraScraper
 REGISTRY["maximum"] = MaximumScraper
+REGISTRY["neocomputer"] = OpenCartScraper
+REGISTRY["accent"] = OpenCartScraper
+REGISTRY["netshop"] = WooCommerceScraper
+REGISTRY["megashop"] = WooCommerceScraper
 
 
 def register(shop_id: str, cls: type[BaseScraper]) -> None:

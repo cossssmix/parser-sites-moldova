@@ -23,5 +23,5 @@ nodriver, camoufox, patchright, playwright-stealth (weak), cloudscraper (legacy)
 
 - curl_cffi: Maximum.md -> 200 OK; Darwin.md -> 403 Cloudflare challenge (detected).
 - nodriver: unavailable (no Chrome/Chromium binary in environment).
-- camoufox: downloading browser runtime; pending validation.
+- camoufox: browser runtime download timed out in this environment (300s); validation pending. Use system Firefox or pre-download runtime.
 - Conclusion: non-CF shops parse via HTTP; CF shops require camoufox/nodriver runtime.

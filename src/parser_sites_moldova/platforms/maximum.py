@@ -9,6 +9,7 @@ from bs4 import BeautifulSoup
 from pydantic import HttpUrl
 
 from ..models import Product, SearchQuery
+from ..utils.price import parse_price
 from .base import PlatformScraper
 
 
@@ -30,8 +31,7 @@ class MaximumScraper(PlatformScraper):
             url = urljoin("https://maximum.md", str(href))
             price_el = card.select_one(".product__item__price-current")
             price_text = price_el.get_text(strip=True) if price_el else "0"
-            price = "".join(ch for ch in price_text if ch.isdigit() or ch in ".,")
-            price = price.replace(",", ".") or "0"
+            price = parse_price(price_text)
             img_el = card.select_one("img.lazy-load")
             img = img_el.get("data-src") if img_el else None
             out.append(

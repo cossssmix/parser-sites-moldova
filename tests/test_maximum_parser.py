@@ -1,6 +1,6 @@
+from parser_sites_moldova.config import SHOP_BY_ID
 from parser_sites_moldova.models import SearchQuery
 from parser_sites_moldova.platforms.maximum import MaximumScraper
-from parser_sites_moldova.config import SHOP_BY_ID
 
 
 def test_parse_search_empty() -> None:
